@@ -1,5 +1,3 @@
-# Notes
-
 - recommender mit neuen (kein eifaches copy)
 - bstehende bewertungs daten --> clustering
 	- "schaar der mensa besucher in gruppen einteilen"
@@ -25,22 +23,10 @@
 - Drum herum kann fertiges aber genutzt werden (spannend ist eher algo) (e.g. rasa ist backend naeher, daher nice)
 - Clustering, CV, ... (basics) auch skikit learn nutzen oso
 
-- `(anfang W4) 15.Sept zwischentermin ausmachen`
-
-- Zeit
-	- 6 wochen laut LP
-	- 4-5 eher realistisch
-	- doch 6 wochen, --> 27.08. (W1) - 05.10. (W5)
-
-# Fixe Sachen 
-
-Von uns selbst bestimmt :)
-
-- Python
-- "Conversational AI for Mensa food recommendations"
 
 
-## For propositionm of concrete topics
+# Formal proposition
+Project-title: "_Conversational AI for Mensa food recommendations_"
 
 - gibt datenbestand der aktuellen essen
 - bewertungsmatrix auf basis historischer daten
@@ -61,12 +47,21 @@ Von uns selbst bestimmt :)
 	- test webapp
 	- testen der hypothesen
 
-- Arbeitsplan:
-	- W1 Scraping, data preparation + normalization
-	- W2+3 Clustering, Ident. representative sample points + similarity function
-	- W4 Conversations
-	- W5 Anbindung an Channels
-	- W6 Evaluation (Case Study)
+## Schedule
 
---> email an Joachim Folz~
-	- im Bilde ist und sich mitgenommen fühlt
+*Time scope*: starting on **August 27th** and ending on **October 5th** (6 weeks in total)
+
+| Week  | Work to be done |
+| :---: | --- |
+| W1    | Scraping, data preparation + normalization |
+| W2+3  | Clustering, Ident. representative sample points + similarity function |
+| W4    | Conversations |
+| W5    | Connect to Channels (text/speech-based: Google Assistant, Telgram, ...) |
+| W6    | Evaluation (Case Study) |
+
+
+# Decisions
+
+- use *Python* (ToDo: 2 or 3?)
+- ToDo: email _Formal Proposition_ & _Schedule_ information to [Joachim Folz](mailto:joachim.folz@dfki.uni-kl.de) 
+- (W4) within week of September 15th (Darko back from vacation) meeting with Darko
