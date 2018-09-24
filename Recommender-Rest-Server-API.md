@@ -9,4 +9,13 @@ All endpoints expect a json body.
   * or with day: `{"user_id":user_id_as_number, "day": day_as_number}`
   * day_as_number has to be a number where 1 = monday, 7 = sunday
 * Returns:
-  * A list of offered meals sorted by the predicted rating
+  * A json list of offered meal titles without addititves sorted by the predicted rating
+  * example response body:
+> {
+>     "prediction": [
+>         "Hähnchenbrustfilet \"Piccata Art\" mit Parmesan-Panade , Spaghetti , Tomaten-Basilikumsoße und Salat",
+>         "Hirse-Käse-Schnitte  mit Zwiebel-Sahnesoße , Kroketten  und Kaisergemüse ",
+>         "Broccoli mit Champignons, Shiitake und Karotten , Reis ",
+>         "Mariniertes Lammfilet  und Bulgur "
+>     ]
+> }
