@@ -19,3 +19,11 @@ All endpoints expect a json body.
 >         "Mariniertes Lammfilet  und Bulgur "
 >     ]
 > }
+
+## /createuser
+* Creates the user with the provided user_id and saves his initial ratings in the Cloud. A user specific df_user_item and user_similarity matrix are created. 
+* Expected body:
+  * `{"user_id": user_id_as_string, "ratings":[int,int,int,int,int]}`
+  * The 5 ratings for the decision points have to be provided
+* Returns:
+  * When successful, the server returns a 200 OK with the message "User created!" 
