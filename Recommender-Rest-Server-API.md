@@ -34,3 +34,11 @@ All endpoints expect a json body.
   * `{"user_id": user_id_as_string, "m_id": m_id_as_number, "rating":rating_as_number}`
 * Returns:
   * "Rating added!" when successful
+
+## /addadditive
+* Adds additives to the users profile
+* Example body:
+  * `{"user_id": "konsti", "additives": ["1", "V+", "V"]}`
+  * "additives" is a list of one or more additives
+* Returns:
+  * "Additives added!" when successful
