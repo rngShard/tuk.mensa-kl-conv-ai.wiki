@@ -27,3 +27,10 @@ All endpoints expect a json body.
   * The 5 ratings for the decision points have to be provided
 * Returns:
   * When successful, the server returns a 200 OK with the message "User created!" 
+
+## /addrating
+* Adds or updates a rating for a specified meal
+* Expected body:
+  * `{"user_id": user_id_as_string, "m_id": m_id_as_number, "rating":rating_as_number}`
+* Returns:
+  * "Rating added!" when successful
