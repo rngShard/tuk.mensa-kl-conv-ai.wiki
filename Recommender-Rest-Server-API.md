@@ -7,18 +7,22 @@ All endpoints expect a json body.
 * Expected body:
   * `{"user_id":user_id_as_string}`
   * or with day: `{"user_id":user_id_as_number, "day": day_as_number}`
-  * day_as_number has to be a number where 1 = monday, 7 = sunday
+  * day_as_number has to be a number where 1 = monday, 5= Friday. 8 = Monday to Friday.
 * Returns:
-  * A json list of offered meal titles without addititves sorted by the predicted rating
+  * "day": the selected day, 8 for Week
+  * A json list of lists of offered meal title without addititves with the highest rating. Each day is saved as a seperate list
   * example response body:
-> {
->     "prediction": [
->         "Hähnchenbrustfilet \"Piccata Art\" mit Parmesan-Panade , Spaghetti , Tomaten-Basilikumsoße und Salat",
->         "Hirse-Käse-Schnitte  mit Zwiebel-Sahnesoße , Kroketten  und Kaisergemüse ",
->         "Broccoli mit Champignons, Shiitake und Karotten , Reis ",
->         "Mariniertes Lammfilet  und Bulgur "
->     ]
-> }
+`{`
+    `"day": 3,`
+    `"meals": [`
+        `[`
+            `"Winzerknorze  mit Schmorzwiebelsoße und Kartoffelsalat ",`
+            `"Hacksteak \"Croatia\"  mit Ajvar-Dip, Pommes frites und Krautsalat ",`
+            `"Vollkorn-Pilzbratling  mit Ajvar-Dip , Pommes frites  und Krautsalat ",`
+            `"Griechische Gemüsepfanne mit Rinderhackfleisch , Nudel-Reis "`
+        `]`
+    `]`
+`}`
 
 ## /createuser
 * Creates the user with the provided user_id and saves his initial ratings in the Cloud. A user specific df_user_item and user_similarity matrix are created. 
